@@ -12,6 +12,7 @@ Prosty autoclicker do Windows po polsku. Ustawiasz przycisk, szybkość i miejsc
 - Nagrywa makra: kliknięcia, przeciąganie, kółko, klawisze i kombinacje typu Ctrl+C. Każdy krok można potem zmienić.
 - Ma profile, czyli osobne ustawienia i makro do każdej gry lub zadania.
 - Chowa się do ikony przy zegarze, a skróty działają dalej.
+- Może uruchamiać się razem z Windows, od razu schowany przy zegarze.
 - Sam się aktualizuje. Można to wyłączyć w ustawieniach (⚙).
 
 ## Skróty
