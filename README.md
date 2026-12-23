@@ -8,12 +8,12 @@ Prosty autoclicker do Windows po polsku. Ustawiasz przycisk, szybkość i miejsc
 
 ## Co potrafi
 
-- Klika lewym, prawym lub środkowym przyciskiem: przy kursorze albo w stałym miejscu, bez końca albo określoną liczbę razy.
-- Nagrywa makra: kliknięcia, przeciąganie, kółko, klawisze i kombinacje typu Ctrl+C. Każdy krok można potem zmienić.
+- Klika lewym, prawym lub środkowym przyciskiem, pojedynczo lub podwójnie: przy kursorze albo w stałym miejscu, bez końca albo określoną liczbę razy.
+- Nagrywa makra: kliknięcia, przeciąganie, kółko, klawisze i kombinacje typu Ctrl+C. Każdy krok można potem zmienić lub powielić.
 - Ma profile, czyli osobne ustawienia i makro do każdej gry lub zadania.
 - Chowa się do ikony przy zegarze, a skróty działają dalej.
 - Może uruchamiać się razem z Windows, od razu schowany przy zegarze.
-- Sam się aktualizuje. Można to wyłączyć w ustawieniach (⚙).
+- Sam się aktualizuje. Można to wyłączyć w ustawieniach (⚙), gdzie widać też numer wersji.
 
 ## Skróty
 
